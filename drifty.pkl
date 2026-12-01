@@ -225,6 +225,10 @@ users {
 
       // Main CI repos
       (mainCiRepoTemplate) {
+        name = "albert-apple-notes"
+        description = "Albert launcher plugin: Apple Notes titles and contents in the global search"
+      }
+      (mainCiRepoTemplate) {
         name = "breezy"
         description =
           "A whiteboard for work thoughts: sticky-note cards and lanes on an infinite canvas"
