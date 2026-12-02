@@ -289,6 +289,11 @@ users {
         name = "rss-to-mail"
         description = "Read from RSS feeds and send an email for every new item"
       }
+      (mainCiRepoTemplate) {
+        name = "setup-maven-wrapper"
+        description =
+          "A GitHub Actions action that downloads the Maven wrapper distribution with retries and a cache"
+      }
       (mainCiSonarcloudRepoTemplate) {
         name = "template-graal"
         description = "A template for graal projects"
