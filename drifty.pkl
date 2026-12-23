@@ -255,6 +255,22 @@ users {
         name = "cclogged"
         description =
           "Logs what Claude Code uses of its limits, and tells agents whether to go on, slow down or wait"
+        environments {
+          ["production"] = new {
+            secrets {
+              "CCLOGGED_SITE_URL"
+              "CCLOGGED_FTP_HOST"
+              "CCLOGGED_FTP_DIRECTORY"
+              "CCLOGGED_FTP_USER"
+              "CCLOGGED_FTP_PASSWORD"
+              "CCLOGGED_DATABASE_DSN"
+              "CCLOGGED_DATABASE_USER"
+              "CCLOGGED_DATABASE_PASSWORD"
+              "CCLOGGED_TOKENS"
+            }
+            protectedBranches = true
+          }
+        }
       }
       (mainCiSonarcloudRepoTemplate) {
         name = "chorito"
