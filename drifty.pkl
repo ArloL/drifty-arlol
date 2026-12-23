@@ -236,9 +236,6 @@ users {
         environments {
           ["production"] = new {
             secrets {
-              // the WEB ones go once breezy deploys with the FTP ones
-              "BREEZY_WEB_USER"
-              "BREEZY_WEB_PASSWORD"
               "BREEZY_SITE_URL"
               "BREEZY_FTP_HOST"
               "BREEZY_FTP_DIRECTORY"
