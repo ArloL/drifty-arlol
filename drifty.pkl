@@ -236,8 +236,15 @@ users {
         environments {
           ["production"] = new {
             secrets {
+              // the WEB ones go once breezy deploys with the FTP ones
               "BREEZY_WEB_USER"
               "BREEZY_WEB_PASSWORD"
+              "BREEZY_SITE_URL"
+              "BREEZY_FTP_HOST"
+              "BREEZY_FTP_DIRECTORY"
+              "BREEZY_FTP_USER"
+              "BREEZY_FTP_PASSWORD"
+              "BREEZY_DATABASE_DSN"
               "BREEZY_DATABASE_USER"
               "BREEZY_DATABASE_PASSWORD"
               "CLOUDFLARE_API_TOKEN"
