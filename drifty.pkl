@@ -416,6 +416,13 @@ users {
         description = "A small jar utility to test kafka connections"
       }
       (defaultRepo) {
+        name = "knackig"
+        description =
+          "Renders Markdown into one self-contained HTML slide deck and checks every slide"
+        branchProtections { ["main"] = ciBranchProtection }
+        rulesets { ["main-branch-rules"] = ciRuleset }
+      }
+      (defaultRepo) {
         name = "menubar-scripts"
         description = "A collection of scripts that can run in e.g. xbar, swiftbar, etc."
       }
@@ -459,11 +466,6 @@ users {
         rulesets { ["main-branch-rules"] = testCiRuleset }
       }
 
-      (noRulesRepo) {
-        name = "knackig"
-        description =
-          "Renders Markdown into one self-contained HTML slide deck and checks every slide"
-      }
       (noRulesRepo) {
         name = "nvd-cves"
         description = "All CVEs from the NVD"
