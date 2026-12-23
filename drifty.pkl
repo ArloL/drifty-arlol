@@ -251,6 +251,11 @@ users {
           }
         }
       }
+      (mainCiRepoTemplate) {
+        name = "cclogged"
+        description =
+          "Logs what Claude Code uses of its limits, and tells agents whether to go on, slow down or wait"
+      }
       (mainCiSonarcloudRepoTemplate) {
         name = "chorito"
         description = "A tool that does some chores in your source code"
