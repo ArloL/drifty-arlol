@@ -460,6 +460,11 @@ users {
       }
 
       (noRulesRepo) {
+        name = "knackig"
+        description =
+          "Renders Markdown into one self-contained HTML slide deck and checks every slide"
+      }
+      (noRulesRepo) {
         name = "nvd-cves"
         description = "All CVEs from the NVD"
         actionsSecrets { "NVD_API_KEY" }
