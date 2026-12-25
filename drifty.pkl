@@ -141,12 +141,14 @@ local sonarcloudEnvironment: Environment = new {
 // ── Repo templates ────────────────────────────────────────────────────────
 
 local noRulesRepo: Repository = new {
+  vulnerabilityAlerts = true
   automatedSecurityFixes = true
   allowMergeCommit = false
   allowSquashMerge = false
   allowAutoMerge = true
   deleteBranchOnMerge = true
   defaultWorkflowPermissions = "read"
+  canApprovePullRequestReviews = true
   immutableReleases = true
 }
 
