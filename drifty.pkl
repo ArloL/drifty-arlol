@@ -198,6 +198,21 @@ users {
         homepageUrl = "https://arlol.github.io/angular-playground/"
         branchProtections { ["main"] = prCheckBranchProtection }
         rulesets { ["main-branch-rules"] = prCheckRuleset }
+        environments {
+          ["production"] = new {
+            secrets {
+              "APEZZI_SITE_URL"
+              "APEZZI_FTP_HOST"
+              "APEZZI_FTP_DIRECTORY"
+              "APEZZI_FTP_USER"
+              "APEZZI_FTP_PASSWORD"
+              "APEZZI_DATABASE_DSN"
+              "APEZZI_DATABASE_USER"
+              "APEZZI_DATABASE_PASSWORD"
+            }
+            protectedBranches = true
+          }
+        }
       }
       (pagesSiteTemplate) {
         name = "arlol.github.io"
